@@ -11,7 +11,7 @@ from theme import ACCENT, BG, DIM, GREEN, MONO, PHOSPHOR, RULE, TRACK, esc, fram
 OUT = Path(__file__).resolve().parent.parent / "sysinfo.svg"
 
 HANDLE = "ANSHRAJPUT"
-TAGLINE = "senior software engineer @ rentok"
+TAGLINE = "mobile engineer ii - flutter @ rentok"
 
 # --- edit these ------------------------------------------------------------
 # Values run ~40 chars max before they collide with the right edge at 11px.
